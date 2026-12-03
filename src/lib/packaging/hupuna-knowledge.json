@@ -1,0 +1,380 @@
+{
+  "title": "Hupuna Packaging Video Knowledge Base - seed v1",
+  "assembled_date": "2026-11-21",
+  "language": "vi",
+  "scope": "Bộ dữ liệu mẫu theo danh mục và quy tắc sáng tạo; chưa phải danh mục toàn bộ SKU/giá/tồn kho của Hupuna",
+  "website_sources": {
+    "catalog": "https://hupuna.com/tat-ca-san-pham/",
+    "categories": "https://hupuna.com/tat-ca-danh-muc/",
+    "carton": "https://hupuna.com/san-xuat-hop-carton-theo-yeu-cau/",
+    "flip": "https://hupuna.com/hop-nap-gai/",
+    "flaps": "https://hupuna.com/hop-carton-nap-doi/",
+    "rigid": "https://hupuna.com/san-xuat-hop-carton-cung-cao-cap-theo-yeu-cau/",
+    "lid_base": "https://hupuna.com/hop-am-duong/",
+    "magnetic": "https://hupuna.com/hop-nam-cham/",
+    "drawer": "https://hupuna.com/hop-ngan-keo/",
+    "butterfly": "https://hupuna.com/hop-canh-buom/",
+    "offset": "https://hupuna.com/hop-offset-mem-1-lop/",
+    "printed": "https://hupuna.com/hop-in-offset/",
+    "bag": "https://hupuna.com/tui-giay/",
+    "mooncake": "https://hupuna.com/khoi-dong-mua-trung-thu/",
+    "pickleball": "https://hupuna.com/hop-dung-vot-pickleball-san-tai-hupuna/",
+    "videos": "https://video.hupuna.com/"
+  },
+  "verified_official_company_capabilities": {
+    "major_groups": [
+      "Hộp carton sóng",
+      "Hộp carton cứng cao cấp",
+      "Hộp offset mềm cao cấp",
+      "Túi giấy",
+      "Khay định hình",
+      "Phụ kiện đóng hàng",
+      "Sản phẩm in nhanh"
+    ],
+    "material_or_construction_options": [
+      "carton 3, 5, 7 lớp",
+      "carton lạnh",
+      "giấy Kraft",
+      "giấy Ivory",
+      "giấy Duplex",
+      "giấy Couche",
+      "giấy mỹ thuật"
+    ],
+    "printing_or_finishing_options": [
+      "in Offset",
+      "in Flexo",
+      "in lụa",
+      "cán màng mờ/bóng",
+      "ép kim",
+      "phủ UV",
+      "dập nổi"
+    ],
+    "warning": "Các tùy chọn được công ty giới thiệu cho danh mục chung, không nhất thiết có ở mọi sản phẩm"
+  },
+  "packaging_families": [
+    {
+      "id": "corrugated_opposing_flaps",
+      "name_vi": "Thùng/hộp carton nắp đối",
+      "official_category": "hộp carton sóng",
+      "mechanics_guidance": "Nắp đối xứng phía trên/dưới; gập các cánh nắp về giữa; có thể cần băng dính để cố định",
+      "camera_guidance_suggested": "Quay quá trình gập cánh và đóng gói, cận kết cấu các lớp sóng",
+      "failure_prevention_suggested": "Không biến thành hộp nắp liền hoặc nam châm",
+      "source_urls": [
+        "https://hupuna.com/san-xuat-hop-carton-theo-yeu-cau/",
+        "https://hupuna.com/hop-carton-nap-doi/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "corrugated_tuck",
+      "name_vi": "Hộp carton nắp gài",
+      "official_category": "hộp carton sóng",
+      "mechanics_guidance": "Tai nắp gài vào khe/cạnh; đóng mở theo rãnh gài thực tế",
+      "camera_guidance_suggested": "Cận chuyển động tai gài, mép gấp và góc hộp, không thêm băng dính nếu cơ cấu không cần",
+      "failure_prevention_suggested": "Không biến thành nắp tách rời hoặc mở như vali",
+      "source_urls": [
+        "https://hupuna.com/hop-nap-gai/",
+        "https://hupuna.com/san-xuat-hop-carton-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "rigid_lid_base",
+      "name_vi": "Hộp cứng âm dương",
+      "official_category": "hộp carton cứng cao cấp",
+      "mechanics_guidance": "Nắp và đáy là hai phần riêng; nắp nhấc thẳng ra khỏi thân; có thể là nắp trùm toàn bộ, nắp trùm một phần hoặc có vai",
+      "camera_guidance_suggested": "Quay tay nhấc nắp, góc chéo nhìn thân và nắp tách rời",
+      "failure_prevention_suggested": "Không sinh bản lề nối nắp và thân",
+      "source_urls": [
+        "https://hupuna.com/hop-am-duong/",
+        "https://hupuna.com/san-xuat-hop-carton-cung-cao-cap-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "magnetic_flip",
+      "name_vi": "Hộp cứng nam châm",
+      "official_category": "hộp carton cứng cao cấp",
+      "mechanics_guidance": "Nắp liền thân, đóng bằng nam châm; cần xác minh vị trí bản lề và mép nam châm của mẫu thật",
+      "camera_guidance_suggested": "Quay điểm mở nắp, tiếng đóng nhẹ nếu có âm thanh gốc",
+      "failure_prevention_suggested": "Không tạo nắp rời, không thêm nam châm lộ ra nếu ảnh không có",
+      "source_urls": [
+        "https://hupuna.com/hop-nam-cham/",
+        "https://hupuna.com/san-xuat-hop-carton-cung-cao-cap-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "drawer_sleeve",
+      "name_vi": "Hộp cứng dạng ngăn kéo",
+      "official_category": "hộp carton cứng cao cấp",
+      "mechanics_guidance": "Khay trong trượt ra khỏi vỏ ngoài theo một trục",
+      "camera_guidance_suggested": "Quay trượt ngang/thẳng một chiều, giữ vỏ ngoài đứng yên",
+      "failure_prevention_suggested": "Không lật nắp hoặc làm méo vỏ ngoài",
+      "source_urls": [
+        "https://hupuna.com/hop-ngan-keo/",
+        "https://hupuna.com/san-xuat-hop-carton-cung-cao-cap-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "butterfly_double_door",
+      "name_vi": "Hộp cứng cánh bướm",
+      "official_category": "hộp carton cứng cao cấp",
+      "mechanics_guidance": "Hai cánh mở sang hai bên trái/phải; cơ cấu chi tiết theo mẫu",
+      "camera_guidance_suggested": "Quay mở đồng đều hai cánh, reveal sản phẩm nếu đã có ảnh sản phẩm bên trong",
+      "failure_prevention_suggested": "Không biến thành nắp gập đơn",
+      "source_urls": [
+        "https://hupuna.com/hop-canh-buom/",
+        "https://hupuna.com/san-xuat-hop-carton-cung-cao-cap-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "offset_folding_carton",
+      "name_vi": "Hộp giấy mềm in Offset",
+      "official_category": "hộp offset mềm cao cấp",
+      "mechanics_guidance": "Dập bế/gấp theo đường cấn, cấu tạo nắp tùy SKU; phôi giấy có thể là Ivory/Couche/Duplex/Kraft",
+      "camera_guidance_suggested": "Quay mặt in, mép gấp và đúng cơ cấu nắp của SKU",
+      "failure_prevention_suggested": "Không mặc định lõi carton cứng hoặc độ dày nhiều lớp",
+      "source_urls": [
+        "https://hupuna.com/hop-offset-mem-1-lop/",
+        "https://hupuna.com/hop-in-offset/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "printed_corrugated",
+      "name_vi": "Hộp carton sóng in Offset/Flexo",
+      "official_category": "hộp carton sóng / offset mềm",
+      "mechanics_guidance": "Giấy mặt in bồi lên carton sóng hoặc in trực tiếp theo kỹ thuật của SKU",
+      "camera_guidance_suggested": "Quay chi tiết màu sắc, mặt in và lớp sóng ở vị trí thực sự lộ ra",
+      "failure_prevention_suggested": "Không gán in Offset cho mọi mẫu",
+      "source_urls": [
+        "https://hupuna.com/hop-in-offset/",
+        "https://hupuna.com/san-xuat-hop-carton-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "paper_bag",
+      "name_vi": "Túi giấy",
+      "official_category": "túi giấy",
+      "mechanics_guidance": "Đáy túi có nếp gấp, quai xách có loại và vị trí tùy mẫu",
+      "camera_guidance_suggested": "Quay tay cầm quai, mặt trước và độ mở đáy túi",
+      "failure_prevention_suggested": "Không thêm quai hoặc lớp phủ kim loại nếu ảnh/mô tả không có",
+      "source_urls": [
+        "https://hupuna.com/tui-giay/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "moon_cake_gift",
+      "name_vi": "Hộp bánh trung thu/quà tặng",
+      "official_category": "hộp carton cứng cao cấp",
+      "mechanics_guidance": "Nhiều cấu tạo: âm dương, nam châm, cánh bướm, ngăn kéo, có khay định hình tùy mẫu",
+      "camera_guidance_suggested": "Quay hộp đóng và mở, bố cục quà nếu có bằng chứng nguồn hình",
+      "failure_prevention_suggested": "Không tự sinh bánh/quà nếu ảnh hộp trống",
+      "source_urls": [
+        "https://hupuna.com/khoi-dong-mua-trung-thu/",
+        "https://hupuna.com/san-xuat-hop-carton-cung-cao-cap-theo-yeu-cau/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "die_cut_insert",
+      "name_vi": "Khay định hình",
+      "official_category": "khay định hình",
+      "mechanics_guidance": "Lỗ/ô định hình theo sản phẩm thật; vật liệu và số ngăn phải xác nhận",
+      "camera_guidance_suggested": "Quay cận khay, các ô và sản phẩm được đặt vào khi có ảnh tham chiếu",
+      "failure_prevention_suggested": "Không thay số ngăn hoặc thêm sản phẩm không có nguồn",
+      "source_urls": [
+        "https://hupuna.com/tat-ca-danh-muc/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "shipping_accessories",
+      "name_vi": "Phụ kiện đóng hàng",
+      "official_category": "phụ kiện đóng hàng",
+      "mechanics_guidance": "Băng dính, màng PE, xốp nổ/foam: không áp dụng cơ chế mở hộp",
+      "camera_guidance_suggested": "Quay thao tác quấn/dán thực tế, vật liệu và độ dày khi có thông số",
+      "failure_prevention_suggested": "Không dùng template mở hộp cho phụ kiện",
+      "source_urls": [
+        "https://hupuna.com/tat-ca-san-pham/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    },
+    {
+      "id": "printed_collateral",
+      "name_vi": "Sản phẩm in nhanh/ấn phẩm",
+      "official_category": "sản phẩm in nhanh",
+      "mechanics_guidance": "Decal/tem nhãn, tờ rơi, brochure, danh thiếp và các ấn phẩm phẳng; tùy SKU",
+      "camera_guidance_suggested": "Quay bề mặt in, cận chữ/logo, lật tờ nếu phù hợp",
+      "failure_prevention_suggested": "Không biến tờ phẳng thành hộp 3D",
+      "source_urls": [
+        "https://hupuna.com/tat-ca-danh-muc/"
+      ],
+      "source_scope": "Cơ chế loại hộp/bao bì; không suy ra từng mẫu cụ thể"
+    }
+  ],
+  "product_profile_example": {
+    "product_id": "FACOLOS_PICKLEBALL_REFERENCE_USER",
+    "display_name": "Hộp giấy đựng vợt FACOLOS PICKLEBALL",
+    "manufacturer_context": "Ảnh có overlay Bao Bì Hupuna; trang chính thức Hupuna có nhắc FACOLOS trong nhóm hộp pickleball",
+    "classification_candidates": [
+      "corrugated_tuck",
+      "printed_corrugated"
+    ],
+    "classification_status": "Chưa xác nhận chính xác cơ chế mở/nắp gài của CHIẾC HỘP trong ảnh; cần dựa vào ảnh sản phẩm thực tế hoặc video quay mở hộp",
+    "dimensions_cm": {
+      "length": 45.5,
+      "width": 22.0,
+      "closed_depth": 4.5,
+      "source": "Người dùng cung cấp; chưa được xác nhận độc lập bằng thông số của SKU trên website"
+    },
+    "proportion_ratios": {
+      "length_to_width": 2.0682,
+      "length_to_depth": 10.1111,
+      "width_to_depth": 4.8889
+    },
+    "visual_description_user_images": {
+      "exterior": "Màu xanh sage, biểu tượng và chữ FACOLOS PICKLEBALL sáng màu, sọc chéo; mặt ngoài dài và dẹt",
+      "interior": "Nền kem, hoa văn GOOD LOOK / GOOD FEEL, thông điệp tiếng Anh, website, FACOLOS Team",
+      "primary_reference_priority": "Ảnh thật của mẫu này, cao hơn bài viết tổng quan"
+    },
+    "public_general_reference_not_this_sku": {
+      "source_url": "https://hupuna.com/hop-dung-vot-pickleball-san-tai-hupuna/",
+      "reported_flexo_dimensions_cm_as_source_order": [
+        [
+          50,
+          6,
+          26
+        ],
+        [
+          46,
+          6,
+          23
+        ]
+      ],
+      "reported_offset_dimensions_cm_as_source_order": [
+        [
+          47,
+          6,
+          23
+        ],
+        [
+          46,
+          6,
+          24
+        ]
+      ],
+      "warning": "Thông số công khai là các mẫu theo cách ghi Dài x Rộng x Cao của nguồn; không được ghi đè kích thước do người dùng cung cấp"
+    },
+    "dont_invent": [
+      "vợt bên trong nếu ảnh thực tế để trống",
+      "bản lề/nắp nam châm mới",
+      "khoang/khay không có ảnh",
+      "nội dung chữ mới",
+      "overlay Bao Bì Hupuna từ ảnh đầu",
+      "đồ vật cửa hàng/nhân vật nền"
+    ],
+    "photo_role_map": {
+      "1": "mặt ngoài; có overlay Bao Bì Hupuna cần loại khỏi hình sản phẩm",
+      "2": "bên trong nắp và đáy",
+      "3": "bên trong góc chéo",
+      "4": "mặt ngoài và góc cạnh",
+      "5": "nắp mở nhìn trực diện"
+    },
+    "source_urls": [
+      "https://hupuna.com/hop-dung-vot-pickleball-san-tai-hupuna/"
+    ]
+  },
+  "data_contract_for_each_sku": {
+    "sku_or_custom_project_id": "string; cần xác nhận",
+    "brand": "string, ghi trên hộp",
+    "manufacturer": "string, tránh tự đồng nhất với brand sản phẩm",
+    "product_name": "string",
+    "family_id": "one of packaging_families",
+    "dimensions_cm": {
+      "length": null,
+      "width": null,
+      "depth_closed": null,
+      "dimension_order_confirmed": false,
+      "outer_or_inner": "unknown"
+    },
+    "mechanism": {
+      "type": "unknown",
+      "hinge_or_lid_position": "unknown",
+      "opening_direction": "unknown",
+      "verified_reference_video": null
+    },
+    "material_and_layers": {
+      "material": null,
+      "layers": null,
+      "flute": null,
+      "paper_weight_gsm": null
+    },
+    "printing_finishing": {
+      "printing": null,
+      "lamination": null,
+      "other": []
+    },
+    "appearance": {
+      "exterior_colors": [],
+      "interior_colors": [],
+      "exact_artwork_files": [],
+      "text_verbatim": []
+    },
+    "reference_media": [
+      {
+        "file_id": "example",
+        "role": "top|side|inside|open|mechanism|logo|MC",
+        "is_authoritative": true
+      }
+    ],
+    "video_intent": {
+      "goal": "giới thiệu sản phẩm",
+      "format": "9:16",
+      "scene_seconds_max": 10,
+      "presenter": null,
+      "spoken_language": "vi"
+    },
+    "evidence_fields": [
+      {
+        "field": "dimensions_cm",
+        "source": "customer-confirmed|manufacturer-SKU|official-generic|inferred|unknown",
+        "source_url": null
+      }
+    ],
+    "missing_fields_policy": "Gắn unknown, không tự tạo thông số và không tuyên bố xác thực"
+  },
+  "rule_engine_suggested": {
+    "priority_order": [
+      "Ảnh thật và bản vẽ đúng SKU đã xác minh",
+      "Thông số SKU do người dùng/nhà sản xuất xác nhận",
+      "Cơ cấu loại hộp đã được xác minh",
+      "Kiến thức danh mục Hupuna",
+      "Phong cách sáng tạo do AI đề xuất"
+    ],
+    "scene_rules": [
+      "Mỗi cảnh ≤10 giây",
+      "Mỗi cảnh một hành động chính",
+      "Không quay mở hộp khi cơ chế chưa được xác nhận",
+      "Không tạo vật phẩm bên trong nếu ảnh gốc cho thấy hộp rỗng",
+      "Không dùng frame cuối từ clip bị báo sai hoặc chưa xác minh làm nguồn nối cảnh",
+      "Giữ nguyên audio AI nếu bật, không pha âm hoặc tạo nhạc mới",
+      "Với MC phải giữ danh tính/giọng nói/bối cảnh, ưu tiên đặt hộp cố định trên bàn khi cần giữ tỷ lệ",
+      "So sánh độ dày và các trục bằng đa góc, không suy ra số cm chính xác từ một frame 2D"
+    ],
+    "video_review_states": [
+      "pass",
+      "geometry_warning",
+      "unverifiable",
+      "service_error"
+    ],
+    "on_review_error": "giữ video đã tạo; không tự tạo lại; không tái sử dụng last frame cho đến khi đạt xác minh hoặc người dùng phê duyệt có trách nhiệm",
+    "reference_handling": "Bộ tri thức này KHÔNG thay đổi logic chọn/upload media hiện hành; chỉ cấp luật cho prompt và đánh giá",
+    "product_mode_for_non_box": "Các dòng túi, phụ kiện, ấn phẩm dùng template riêng; không áp dụng khung hộp cho tất cả sản phẩm"
+  }
+}

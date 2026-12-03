@@ -1,0 +1,8 @@
+/node_modules/
+/.next/
+/out/
+/.studio-muse/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
